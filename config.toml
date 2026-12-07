@@ -1,0 +1,9 @@
+# Forces the light theme so text, inputs and the chat box always have
+# dark-on-light contrast. Users can still switch themes from the Streamlit
+# menu; the custom CSS in app.py keeps every element readable in both.
+[theme]
+base = "light"
+primaryColor = "#6d4aff"
+backgroundColor = "#fbfaff"
+secondaryBackgroundColor = "#ffffff"
+textColor = "#202044"
